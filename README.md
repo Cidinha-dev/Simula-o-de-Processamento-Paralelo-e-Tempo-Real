@@ -1,0 +1,1 @@
+# Simula-o-de-Processamento-Paralelo-e-Tempo-Real
