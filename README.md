@@ -1,15 +1,15 @@
 # Simulação de Processamento Paralelo e Tempo Real
 
-## 📖 Descrição
+##  Descrição
 Sistema que simula processamento paralelo de tarefas com diferentes níveis de prioridade, demonstrando os benefícios do paralelismo frente ao processamento sequencial.
 
-## 🚀 Como Executar
+##  Como Executar
 
 ### Pré-requisitos
 - Python 3.6 ou superior
 
 ### Execução
-```bash
+
 # Clone ou descompacte o projeto
 cd processamento_paralelo
 
@@ -17,8 +17,7 @@ cd processamento_paralelo
 python main.py
 
 
-
-## 🎯 Características da Implementação
+##  Características da Implementação
 
 ### 1. **Sistema de Prioridades**
 - **CRITICAL**: Tarefas de monitoramento (processamento rápido)
@@ -37,7 +36,8 @@ python main.py
 - Eficiência do paralelismo
 - Distribuição por worker e prioridade
 
-## 📦 Para Entregar
+
+##  Para Entregar
 
 Compacte os 4 arquivos em um ZIP:
 ```bash
@@ -48,7 +48,7 @@ processamento_paralelo.zip
 └── README.md
 
 
-🚀 SIMULAÇÃO DE PROCESSAMENTO PARALELO E TEMPO REAL
+ SIMULAÇÃO DE PROCESSAMENTO PARALELO E TEMPO REAL
 =======================================================
 Total de tarefas geradas: 16
 Distribuição de prioridades:
