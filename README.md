@@ -37,17 +37,8 @@ python main.py
 - Distribuição por worker e prioridade
 
 
-##  Para Entregar
 
-Compacte os 4 arquivos em um ZIP:
 ```bash
-processamento_paralelo.zip
-├── main.py
-├── task_scheduler.py
-├── task.py
-└── README.md
-
-
  SIMULAÇÃO DE PROCESSAMENTO PARALELO E TEMPO REAL
 =======================================================
 Total de tarefas geradas: 16
